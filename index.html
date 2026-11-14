@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>죠죠의 기묘한 모험 1부~7부 아카이브 | JoJo's Bizarre Adventure</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-500 selection:text-black">
+
+  <!-- 상단 네비게이션 바 -->
+  <header class="sticky top-0 z-40 bg-slate-950/90 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500 to-purple-600 flex items-center justify-center shadow-lg shadow-purple-500/20">
+          <i class="fa-solid fa-star text-white text-lg"></i>
+        </div>
+        <div>
+          <h1 class="text-lg sm:text-xl font-black font-jojo tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-pink-400 to-purple-400">
+            JOJO ARCHIVE
+          </h1>
+          <p class="text-[10px] text-gray-400 tracking-tight hidden sm:block">죠죠의 기묘한 모험 1부~7부 공식 총정리</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button id="open-quiz-btn" class="px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white text-xs sm:text-sm font-bold shadow-md transition flex items-center gap-1.5">
+          <i class="fa-solid fa-wand-magic-sparkles text-amber-300"></i>
+          <span>내 스탠드 찾기</span>
+        </button>
+        <a href="#quote-section" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-gray-300 text-xs sm:text-sm font-semibold transition border border-slate-700 flex items-center gap-1.5">
+          <i class="fa-solid fa-quote-right text-amber-400"></i>
+          <span class="hidden sm:inline">명대사 룰렛</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 메인 히어로 섹션 -->
+  <section class="relative pt-12 pb-8 px-4 sm:px-6 lg:px-8 overflow-hidden bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+    <div class="max-w-6xl mx-auto text-center relative z-10">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/80 border border-slate-700 text-amber-400 text-xs font-black tracking-wider uppercase mb-4 shadow-inner">
+        <span class="animate-pulse">●</span> HIROHIKO ARAKI'S MASTERPIECE
+      </div>
+      <h2 class="text-3xl sm:text-6xl font-black tracking-tight text-white mb-4">
+        죠죠의 기묘한 모험 <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-rose-400 to-purple-500">1부 ~ 7부</span>
+      </h2>
+      <p class="text-sm sm:text-lg text-gray-300 max-w-2xl mx-auto font-medium leading-relaxed">
+        1880년대 영국의 저택에서 시작된 백 년의 피의 운명부터 북미 대륙을 달리는 세기의 레이스까지! 
+        등장인물, 스탠드 능력, 스토리, 테마곡 및 오마주 정보를 한눈에 살펴보세요.
+      </p>
+
+      <!-- 명대사 룰렛 위젯 배너 -->
+      <div id="quote-section" class="mt-8 max-w-2xl mx-auto comic-box p-4 sm:p-6 bg-slate-900/90 border border-amber-500/30 shadow-xl">
+        <div class="flex items-center justify-between gap-2 mb-2 pb-2 border-b border-slate-800 text-xs font-bold text-gray-400">
+          <span class="flex items-center gap-1.5 text-amber-400">
+            <i class="fa-solid fa-sparkles"></i> 죠죠의 기묘한 시그니처 명대사
+          </span>
+          <button id="random-quote-btn" class="px-2.5 py-1 rounded bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 text-xs font-bold transition flex items-center gap-1">
+            <i class="fa-solid fa-dice"></i> 다음 대사 뽑기
+          </button>
+        </div>
+        <div class="py-2">
+          <p id="quote-display" class="text-base sm:text-xl font-black text-amber-200 italic">
+            "내 청춘은 디오와의 청춘! 이제부터 그 결말을 짓겠어!"
+          </p>
+          <div class="mt-2 text-xs font-bold text-gray-400 flex items-center justify-end gap-2">
+            <span id="quote-part" class="px-2 py-0.5 rounded bg-purple-900/40 text-purple-300 border border-purple-700/50">1부</span>
+            <span id="quote-speaker" class="text-white font-extrabold">조나단 죠스타</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1부~7부 선택 탭 네비게이션 -->
+  <section class="sticky top-16 z-30 bg-slate-950/95 backdrop-blur-md border-b border-slate-800 py-3 px-4 shadow-xl">
+    <div class="max-w-7xl mx-auto">
+      <div id="parts-tab-container" class="grid grid-cols-4 sm:grid-cols-7 gap-2 overflow-x-auto pb-1 sm:pb-0">
+        <!-- JS로 동적 생성 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 메인 콘텐츠 영역 -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
+
+    <!-- 1. 파트 헤더 & 정보 배너 -->
+    <section id="part-header-container">
+      <!-- JS로 동적 렌더링 -->
+    </section>
+
+    <!-- 2. 스토리 요약 (기승전결 3단계) -->
+    <section id="synopsis-container">
+      <!-- JS로 동적 렌더링 -->
+    </section>
+
+    <!-- 3. 등장인물 & 스탠드 도감 섹션 -->
+    <section id="characters-section" class="space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-4 border-b border-slate-800">
+        <div>
+          <div class="flex items-center gap-2 mb-1">
+            <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Character & Stand Archive</span>
+          </div>
+          <h3 class="text-2xl sm:text-3xl font-black text-white flex items-center gap-3">
+            주요 등장인물 & 능력 도감
+            <span id="character-count-badge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-800 text-gray-300 border border-slate-700">
+              --
+            </span>
+          </h3>
+        </div>
+
+        <!-- 필터 및 검색 컨트롤러 -->
+        <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+          <!-- 역할 필터 버튼들 -->
+          <div class="inline-flex rounded-lg bg-slate-900 p-1 border border-slate-800 text-xs font-bold">
+            <button class="role-filter-btn px-3 py-1.5 rounded-md transition bg-amber-500 text-slate-900 font-black" data-role="all">
+              전체
+            </button>
+            <button class="role-filter-btn px-3 py-1.5 rounded-md transition text-gray-400 hover:text-white" data-role="protagonist">
+              주인공
+            </button>
+            <button class="role-filter-btn px-3 py-1.5 rounded-md transition text-gray-400 hover:text-white" data-role="ally">
+              동료
+            </button>
+            <button class="role-filter-btn px-3 py-1.5 rounded-md transition text-gray-400 hover:text-white" data-role="antagonist">
+              숙적/빌런
+            </button>
+          </div>
+
+          <!-- 검색 범위 셀렉트 & 인풋 -->
+          <div class="flex items-center gap-1.5 bg-slate-900 rounded-lg p-1 border border-slate-800">
+            <select id="search-scope-select" class="bg-slate-800 text-gray-300 text-xs rounded px-2 py-1.5 border border-slate-700 focus:outline-none">
+              <option value="current">현재 부에서 검색</option>
+              <option value="all">1~7부 전체 검색</option>
+            </select>
+            <div class="relative">
+              <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-gray-500 text-xs"></i>
+              <input 
+                type="text" 
+                id="character-search-input" 
+                placeholder="인물, 스탠드, 대사 검색..." 
+                class="bg-slate-950 text-white text-xs rounded-md pl-8 pr-3 py-1.5 border border-slate-700 focus:outline-none focus:border-amber-400 w-44 sm:w-56"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 캐릭터 그리드 -->
+      <div id="characters-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- JS로 동적 렌더링 -->
+      </div>
+    </section>
+
+    <!-- 4. 죠죠 전 파트 한눈에 보는 연대기 & 가계도 요약 카드 -->
+    <section class="comic-box p-6 sm:p-8 bg-slate-900 border border-slate-800">
+      <div class="mb-6">
+        <h3 class="text-xl sm:text-2xl font-black text-white flex items-center gap-2 mb-1">
+          <i class="fa-solid fa-timeline text-purple-400"></i> 1부~7부 죠스타 가문 연대기 & 세계관 구조
+        </h3>
+        <p class="text-xs sm:text-sm text-gray-400">100년의 피의 혈통과 우주의 일순으로 완성된 장대한 서사 구조</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-blue-500/30">
+          <div class="font-black text-blue-400 text-sm mb-1">Part 1 & 2 • 파문의 시대</div>
+          <p class="text-gray-300 leading-relaxed">
+            조나단 죠스타와 손자 죠셉 죠스타. 석가면의 흡혈귀와 태고의 지배자 '기둥 속 사내들'에 맞선 인간의 숭고한 용기와 파문(Hamon)의 호흡.
+          </p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-purple-500/30">
+          <div class="font-black text-purple-400 text-sm mb-1">Part 3 & 4 • 스탠드의 만개</div>
+          <p class="text-gray-300 leading-relaxed">
+            쿠죠 죠타로의 이집트 원정과 히가시카타 죠스케의 모리오초 일상. '스탠드' 개념의 도입과 타로 카드/음악 오마주 능력의 집대성.
+          </p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-amber-500/30">
+          <div class="font-black text-amber-400 text-sm mb-1">Part 5 & 6 • 숙명의 종막</div>
+          <p class="text-gray-300 leading-relaxed">
+            죠르노 죠바나의 황금의 바람과 쿠죠 죠린의 스톤 오션. 스탠드 레퀴엠과 우주 가속(일순)으로 100년에 걸친 DIO의 저주가 완결됨.
+          </p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-sky-500/30">
+          <div class="font-black text-sky-400 text-sm mb-1">Part 7 • 신세계와 회전</div>
+          <p class="text-gray-300 leading-relaxed">
+            일순 후 평행세계인 1890년대 북미 대륙. 죠니 죠스타와 자이로 체펠리가 펼치는 대륙 횡단 레이스와 성인의 유해, 황금장방형의 회전(Spin).
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 캐릭터 상세 모달 -->
+  <div id="character-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 modal-backdrop hidden overflow-y-auto">
+    <div id="modal-content" class="bg-slate-950 border border-slate-700 rounded-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto shadow-2xl relative">
+      <!-- JS로 동적 렌더링 -->
+    </div>
+  </div>
+
+  <!-- 스탠드 진단 테스트 모달 -->
+  <div id="quiz-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 modal-backdrop hidden">
+    <div class="bg-slate-950 border border-amber-500/40 rounded-2xl w-full max-w-xl p-6 sm:p-8 shadow-2xl relative modal-content-anim">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-800 mb-6">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-wand-magic-sparkles text-amber-400 text-lg"></i>
+          <h3 class="text-xl font-black text-white">기묘한 스탠드 적성 테스트</h3>
+        </div>
+        <button id="close-quiz-btn" class="text-gray-400 hover:text-white text-lg">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div id="quiz-body">
+        <!-- JS로 동적 렌더링 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 푸터 -->
+  <footer class="mt-auto bg-slate-950 border-t border-slate-800 py-8 px-4 text-center text-xs text-gray-500">
+    <div class="max-w-7xl mx-auto space-y-2">
+      <p class="font-bold text-gray-400">
+        죠죠의 기묘한 모험 (JoJo's Bizarre Adventure / ジョジョの奇妙な冒険)
+      </p>
+      <p>
+        원작: 아라키 히로히코 (荒木飛呂彦) | 슈에이샤 (Shueisha) | 애니메이션 제작: david production
+      </p>
+      <p class="text-gray-600">
+        본 웹사이트는 죠죠의 기묘한 모험 1부~7부의 등장인물과 줄거리를 감상 및 학습할 수 있도록 제작된 팬 아카이브 웹 애플리케이션입니다.
+      </p>
+    </div>
+  </footer>
+
+  <!-- 스크립트 로드 -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
