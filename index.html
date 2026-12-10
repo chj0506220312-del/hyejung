@@ -1,249 +1,611 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>죠죠의 기묘한 모험 1부~7부 아카이브 | JoJo's Bizarre Adventure</title>
-  
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Font Awesome 6 Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  
-  <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도윤 DOYOON — 강도윤 | RUSTY NOISE 공식 포트폴리오</title>
+<meta name="description" content="서울 인디 씬의 펑크 록 보컬리스트 강도윤(도윤). 밴드 RUSTY NOISE의 프론트맨. 디스코그래피, 라이브 이력, 북킹 컨택트.">
+<meta name="theme-color" content="#0e0e10">
+<meta property="og:title" content="도윤 DOYOON — 강도윤 | RUSTY NOISE">
+<meta property="og:description" content="서울 인디 씬의 펑크 록 보컬리스트. 밴드 RUSTY NOISE 프론트맨.">
+<meta property="og:image" content="assets/images/img_01_hero.jpg">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Serif+KR:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<noscript><style>.reveal{opacity:1 !important;transform:none !important}.meter span{width:var(--v)}</style></noscript>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0e10'/%3E%3Cpath d='M7 8h6l3 9 3-9h6l-6 16h-6z' fill='%23e05a2b'/%3E%3C/svg%3E">
 </head>
-<body class="min-h-screen flex flex-col selection:bg-amber-500 selection:text-black">
+<body>
 
-  <!-- 상단 네비게이션 바 -->
-  <header class="sticky top-0 z-40 bg-slate-950/90 backdrop-blur-md border-b border-slate-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500 to-purple-600 flex items-center justify-center shadow-lg shadow-purple-500/20">
-          <i class="fa-solid fa-star text-white text-lg"></i>
-        </div>
-        <div>
-          <h1 class="text-lg sm:text-xl font-black font-jojo tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-pink-400 to-purple-400">
-            JOJO ARCHIVE
-          </h1>
-          <p class="text-[10px] text-gray-400 tracking-tight hidden sm:block">죠죠의 기묘한 모험 1부~7부 공식 총정리</p>
-        </div>
-      </div>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
 
-      <div class="flex items-center gap-2 sm:gap-3">
-        <button id="open-quiz-btn" class="px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white text-xs sm:text-sm font-bold shadow-md transition flex items-center gap-1.5">
-          <i class="fa-solid fa-wand-magic-sparkles text-amber-300"></i>
-          <span>내 스탠드 찾기</span>
-        </button>
-        <a href="#quote-section" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-gray-300 text-xs sm:text-sm font-semibold transition border border-slate-700 flex items-center gap-1.5">
-          <i class="fa-solid fa-quote-right text-amber-400"></i>
-          <span class="hidden sm:inline">명대사 룰렛</span>
-        </a>
-      </div>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner">
+    <a class="brand" href="#hero" aria-label="맨 위로">
+      <span class="brand__mark" aria-hidden="true">RN</span>
+      <span class="brand__text">
+        <strong>RUSTY NOISE</strong>
+        <em>SEOUL, KR</em>
+      </span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="주요 섹션">
+      <ol class="nav__list">
+        <li><a href="#hero"><span class="nav__num">01</span>Hero</a></li>
+        <li><a href="#profile"><span class="nav__num">02</span>Profile</a></li>
+        <li><a href="#story"><span class="nav__num">03</span>Story</a></li>
+        <li><a href="#works"><span class="nav__num">04</span>Works</a></li>
+        <li><a href="#highlight"><span class="nav__num">05</span>Contact</a></li>
+      </ol>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="메뉴 열기">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ======================= 01 HERO ======================= -->
+  <section class="hero" id="hero" aria-labelledby="hero-title">
+    <div class="hero__media">
+      <img id="heroImage" src="assets/images/img_01_hero.jpg" alt="어두운 홍대 언더그라운드 클럽 무대에서 마이크 스탠드를 잡고 있는 강도윤" width="1920" height="1080" fetchpriority="high" decoding="async">
+      <div class="hero__scrim" aria-hidden="true"></div>
     </div>
-  </header>
 
-  <!-- 메인 히어로 섹션 -->
-  <section class="relative pt-12 pb-8 px-4 sm:px-6 lg:px-8 overflow-hidden bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
-    <div class="max-w-6xl mx-auto text-center relative z-10">
-      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/80 border border-slate-700 text-amber-400 text-xs font-black tracking-wider uppercase mb-4 shadow-inner">
-        <span class="animate-pulse">●</span> HIROHIKO ARAKI'S MASTERPIECE
-      </div>
-      <h2 class="text-3xl sm:text-6xl font-black tracking-tight text-white mb-4">
-        죠죠의 기묘한 모험 <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-rose-400 to-purple-500">1부 ~ 7부</span>
-      </h2>
-      <p class="text-sm sm:text-lg text-gray-300 max-w-2xl mx-auto font-medium leading-relaxed">
-        1880년대 영국의 저택에서 시작된 백 년의 피의 운명부터 북미 대륙을 달리는 세기의 레이스까지! 
-        등장인물, 스탠드 능력, 스토리, 테마곡 및 오마주 정보를 한눈에 살펴보세요.
+    <p class="hero__rail" aria-hidden="true">SEOUL — INDEPENDENT SCENE — EST. 2024</p>
+
+    <div class="hero__inner">
+      <p class="eyebrow hero__eyebrow reveal">
+        <span class="dot" aria-hidden="true"></span> BAND RUSTY NOISE / 러스티 노이즈 — VOCAL &amp; FRONTMAN
       </p>
 
-      <!-- 명대사 룰렛 위젯 배너 -->
-      <div id="quote-section" class="mt-8 max-w-2xl mx-auto comic-box p-4 sm:p-6 bg-slate-900/90 border border-amber-500/30 shadow-xl">
-        <div class="flex items-center justify-between gap-2 mb-2 pb-2 border-b border-slate-800 text-xs font-bold text-gray-400">
-          <span class="flex items-center gap-1.5 text-amber-400">
-            <i class="fa-solid fa-sparkles"></i> 죠죠의 기묘한 시그니처 명대사
-          </span>
-          <button id="random-quote-btn" class="px-2.5 py-1 rounded bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 text-xs font-bold transition flex items-center gap-1">
-            <i class="fa-solid fa-dice"></i> 다음 대사 뽑기
-          </button>
-        </div>
-        <div class="py-2">
-          <p id="quote-display" class="text-base sm:text-xl font-black text-amber-200 italic">
-            "내 청춘은 디오와의 청춘! 이제부터 그 결말을 짓겠어!"
-          </p>
-          <div class="mt-2 text-xs font-bold text-gray-400 flex items-center justify-end gap-2">
-            <span id="quote-part" class="px-2 py-0.5 rounded bg-purple-900/40 text-purple-300 border border-purple-700/50">1부</span>
-            <span id="quote-speaker" class="text-white font-extrabold">조나단 죠스타</span>
-          </div>
-        </div>
+      <h1 class="hero__title" id="hero-title">
+        <span class="hero__title-kr reveal">강도윤</span>
+        <span class="hero__title-en reveal" data-delay="1">DOYOON</span>
+      </h1>
+
+      <p class="hero__slogan reveal" data-delay="2">
+        “신호는 끊겼고, 우리는 아직 시끄럽다.”
+        <span class="hero__slogan-src">— 〈No Signal in Seoul〉 중</span>
+      </p>
+
+      <div class="hero__actions reveal" data-delay="3">
+        <a class="btn btn--solid" href="#works">디스코그래피 보기</a>
+        <a class="btn btn--ghost" href="#highlight">라이브 하이라이트</a>
+        <button class="btn btn--ghost btn--sheet" type="button" data-modal="modal-sheet">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          3면 캐릭터 시트
+        </button>
       </div>
+
+      <dl class="hero__facts reveal" data-delay="4">
+        <div><dt>BASED IN</dt><dd>서울 · 홍대 / 문래 / 합정</dd></div>
+        <div><dt>ACTIVE</dt><dd>2024 — 현재</dd></div>
+        <div><dt>RELEASES</dt><dd>EP 2매 · 라이브 세션 다수</dd></div>
+      </dl>
     </div>
+
+    <a class="scroll-cue" href="#profile" aria-label="아래로 스크롤">
+      <span class="scroll-cue__line" aria-hidden="true"></span>
+      <span class="scroll-cue__label">SCROLL</span>
+    </a>
   </section>
 
-  <!-- 1부~7부 선택 탭 네비게이션 -->
-  <section class="sticky top-16 z-30 bg-slate-950/95 backdrop-blur-md border-b border-slate-800 py-3 px-4 shadow-xl">
-    <div class="max-w-7xl mx-auto">
-      <div id="parts-tab-container" class="grid grid-cols-4 sm:grid-cols-7 gap-2 overflow-x-auto pb-1 sm:pb-0">
-        <!-- JS로 동적 생성 -->
-      </div>
+  <!-- marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>GARAGE PUNK</span><span class="sep">✳</span>
+      <span>POST-PUNK REVIVAL</span><span class="sep">✳</span>
+      <span>ALTERNATIVE ROCK</span><span class="sep">✳</span>
+      <span>HONGDAE UNDERGROUND</span><span class="sep">✳</span>
+      <span>GARAGE PUNK</span><span class="sep">✳</span>
+      <span>POST-PUNK REVIVAL</span><span class="sep">✳</span>
+      <span>ALTERNATIVE ROCK</span><span class="sep">✳</span>
+      <span>HONGDAE UNDERGROUND</span><span class="sep">✳</span>
     </div>
-  </section>
+  </div>
 
-  <!-- 메인 콘텐츠 영역 -->
-  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
+  <!-- ======================= 02 PROFILE ======================= -->
+  <section class="section section--profile" id="profile" aria-labelledby="profile-title">
+    <div class="container">
 
-    <!-- 1. 파트 헤더 & 정보 배너 -->
-    <section id="part-header-container">
-      <!-- JS로 동적 렌더링 -->
-    </section>
+      <div class="section-head reveal">
+        <p class="section-head__index">02 <span>/</span> PROFILE</p>
+        <h2 class="section-head__title" id="profile-title">아티스트 소개</h2>
+        <p class="section-head__note">거친 톤, 직관적인 문장. 무대에서 시작해 무대로 끝나는 사람.</p>
+      </div>
 
-    <!-- 2. 스토리 요약 (기승전결 3단계) -->
-    <section id="synopsis-container">
-      <!-- JS로 동적 렌더링 -->
-    </section>
+      <div class="profile-grid">
 
-    <!-- 3. 등장인물 & 스탠드 도감 섹션 -->
-    <section id="characters-section" class="space-y-6">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-4 border-b border-slate-800">
-        <div>
-          <div class="flex items-center gap-2 mb-1">
-            <span class="w-3 h-3 rounded-full bg-amber-400"></span>
-            <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Character & Stand Archive</span>
+        <figure class="profile-figure reveal">
+          <div class="profile-figure__frame">
+            <img src="assets/images/img_02_profile.jpg" alt="문래동 콘크리트 골목에서 늦은 오후 햇빛을 받고 서 있는 강도윤" width="1080" height="1440" loading="lazy">
+            <span class="tape" aria-hidden="true"></span>
           </div>
-          <h3 class="text-2xl sm:text-3xl font-black text-white flex items-center gap-3">
-            주요 등장인물 & 능력 도감
-            <span id="character-count-badge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-800 text-gray-300 border border-slate-700">
-              --
-            </span>
-          </h3>
-        </div>
+          <figcaption>FIG. 01 — 문래동, 2026. 자연광 / 35mm 필름</figcaption>
+        </figure>
 
-        <!-- 필터 및 검색 컨트롤러 -->
-        <div class="flex flex-wrap items-center gap-2 sm:gap-3">
-          <!-- 역할 필터 버튼들 -->
-          <div class="inline-flex rounded-lg bg-slate-900 p-1 border border-slate-800 text-xs font-bold">
-            <button class="role-filter-btn px-3 py-1.5 rounded-md transition bg-amber-500 text-slate-900 font-black" data-role="all">
-              전체
-            </button>
-            <button class="role-filter-btn px-3 py-1.5 rounded-md transition text-gray-400 hover:text-white" data-role="protagonist">
-              주인공
-            </button>
-            <button class="role-filter-btn px-3 py-1.5 rounded-md transition text-gray-400 hover:text-white" data-role="ally">
-              동료
-            </button>
-            <button class="role-filter-btn px-3 py-1.5 rounded-md transition text-gray-400 hover:text-white" data-role="antagonist">
-              숙적/빌런
-            </button>
+        <div class="profile-body">
+
+          <dl class="factsheet reveal">
+            <div class="factsheet__row"><dt>이름 / NAME</dt><dd>강도윤 <span class="en">Kang Doyoon</span></dd></div>
+            <div class="factsheet__row"><dt>활동명 / STAGE</dt><dd>도윤 <span class="en">DOYOON</span></dd></div>
+            <div class="factsheet__row"><dt>소속 / BAND</dt><dd>RUSTY NOISE <span class="en">러스티 노이즈</span></dd></div>
+            <div class="factsheet__row"><dt>포지션 / ROLE</dt><dd>메인 보컬 · 프론트맨 <span class="en">서브 기타 · 작사/작곡</span></dd></div>
+            <div class="factsheet__row"><dt>출생 / BORN</dt><dd>2004 <span class="en">만 22세</span></dd></div>
+            <div class="factsheet__row"><dt>거점 / BASE</dt><dd>대한민국 서울 <span class="en">홍대 · 문래 · 합정</span></dd></div>
+            <div class="factsheet__row"><dt>장르 / GENRE</dt><dd>Garage Punk, Post-Punk Revival, Alternative Rock</dd></div>
+          </dl>
+
+          <div class="bio reveal">
+            <p class="bio__lead">
+              서울 인디 씬을 기반으로 활동하는 20대 초반의 펑크 록 보컬리스트이자 프론트맨.
+              거칠지만 직관적인 보컬 톤과 무대를 장악하는 에너지로 관객과 호흡한다.
+            </p>
+            <p>
+              무대 위에서는 주로 마이크 스탠드를 잡고 퍼포먼스에 집중하며, 일부 트랙에서는 거친
+              디스토션 톤의 리듬 기타를 직접 연주한다. 청춘의 불안과 냉소, 날것 그대로의 감정을
+              가감 없이 담아내는 가사가 특징이다.
+            </p>
           </div>
 
-          <!-- 검색 범위 셀렉트 & 인풋 -->
-          <div class="flex items-center gap-1.5 bg-slate-900 rounded-lg p-1 border border-slate-800">
-            <select id="search-scope-select" class="bg-slate-800 text-gray-300 text-xs rounded px-2 py-1.5 border border-slate-700 focus:outline-none">
-              <option value="current">현재 부에서 검색</option>
-              <option value="all">1~7부 전체 검색</option>
-            </select>
-            <div class="relative">
-              <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-gray-500 text-xs"></i>
-              <input 
-                type="text" 
-                id="character-search-input" 
-                placeholder="인물, 스탠드, 대사 검색..." 
-                class="bg-slate-950 text-white text-xs rounded-md pl-8 pr-3 py-1.5 border border-slate-700 focus:outline-none focus:border-amber-400 w-44 sm:w-56"
-              >
+          <!-- TABS -->
+          <div class="tabs reveal" data-tabs>
+            <div class="tabs__bar" role="tablist" aria-label="강도윤 상세 정보">
+              <button class="tab is-active" id="tab-1" role="tab" aria-selected="true" aria-controls="panel-1" tabindex="0" type="button">활동 연대기</button>
+              <button class="tab" id="tab-2" role="tab" aria-selected="false" aria-controls="panel-2" tabindex="-1" type="button">음악적 스타일</button>
+              <button class="tab" id="tab-3" role="tab" aria-selected="false" aria-controls="panel-3" tabindex="-1" type="button">크리에이티브 역량</button>
+            </div>
+
+            <div class="tabs__panel is-active" id="panel-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+              <ol class="timeline timeline--compact">
+                <li>
+                  <span class="timeline__date">2024 하반기</span>
+                  <div class="timeline__text"><strong>홍대 클럽 라이브 시작</strong><p>FF, 프리즘홀, 스트레인지프룻 등 소규모 클럽 무대를 중심으로 활동을 시작했다.</p></div>
+                </li>
+                <li>
+                  <span class="timeline__date">2025.08</span>
+                  <div class="timeline__text"><strong>1집 EP 《UNDERGROUND STATIC》</strong><p>5곡 수록. 데뷔 EP 발매와 동시에 타이틀곡 〈No Signal in Seoul〉이 인디 커뮤니티에서 회자되었다.</p></div>
+                </li>
+                <li>
+                  <span class="timeline__date">2025.09</span>
+                  <div class="timeline__text"><strong>첫 단독 기획 공연 〈STATIC NIGHT〉</strong><p>발매 기념 단독 공연을 전석 매진으로 마쳤다.</p></div>
+                </li>
+                <li>
+                  <span class="timeline__date">2026.06</span>
+                  <div class="timeline__text"><strong>2집 EP 《CONCRETE YOUTH》</strong><p>6곡 수록. 밴드 사운드가 한층 단단해졌고, 연주와 프로듀싱에 직접 참여했다.</p></div>
+                </li>
+                <li>
+                  <span class="timeline__date">2026.07</span>
+                  <div class="timeline__text"><strong>서울 · 부산 클럽 투어</strong><p>2개 도시를 도는 발매 기념 클럽 투어를 진행했다.</p></div>
+                </li>
+                <li>
+                  <span class="timeline__date">2026 하반기</span>
+                  <div class="timeline__text"><strong>컴필레이션 &amp; 페스티벌</strong><p>인디 록 컴필레이션 앨범에 참여하고, 로컬 록 페스티벌 서브 스테이지에 올랐다.</p></div>
+                </li>
+              </ol>
+            </div>
+
+            <div class="tabs__panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0" hidden>
+              <ul class="definition-list">
+                <li>
+                  <span class="definition-list__term">장르</span>
+                  <div><p>개러지 펑크(Garage Punk), 포스트 펑크 리바이벌, 얼터너티브 록. 3분 안에 끝나는 곡, 접점이 거의 없는 편곡, 아날로그 드럼과 로우파이한 기타 톤을 선호한다.</p></div>
+                </li>
+                <li>
+                  <span class="definition-list__term">보컬</span>
+                  <div><p>정제되지 않은 거친 질감과 직선적인 샤우팅, 폭발적인 성량. 속삭임과 절규 사이를 한 마디 안에서 오가는 다이내믹을 즐겨 쓴다.</p></div>
+                </li>
+                <li>
+                  <span class="definition-list__term">무대 연출</span>
+                  <div><p>빈티지 데님 재킷과 그래픽 티셔츠 등 미니멀하면서도 스트릿 무드가 살아있는 스타일링. 마이크 스탠드를 축으로 삼아 관객과의 거리를 좁히는 역동적인 라이브 퍼포먼스.</p></div>
+                </li>
+              </ul>
+              <ul class="chips" aria-label="사운드 키워드">
+                <li>거친 디스토션</li><li>직선적 샤우팅</li><li>아날로그 드럼</li><li>로우파이 질감</li><li>3분 펑크</li><li>서사적 가사</li>
+              </ul>
+            </div>
+
+            <div class="tabs__panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0" hidden>
+              <ul class="skill-list">
+                <li class="skill">
+                  <div class="skill__head"><span>송라이팅 <em>SONGWRITING</em></span><span class="skill__val">전곡 작사 · 메인 멜로디 작곡</span></div>
+                  <div class="meter" role="img" aria-label="송라이팅 숙련도 92퍼센트"><span style="--v:92%"></span></div>
+                  <p>1·2집 전곡의 가사와 메인 멜로디를 직접 쓴다. 노트에 먼저 문장을 적고, 그 문장의 리듬에 기타 리프를 붙이는 방식으로 작업한다.</p>
+                </li>
+                <li class="skill">
+                  <div class="skill__head"><span>일렉트릭 기타 <em>GUITAR</em></span><span class="skill__val">리듬 기타 · 라이브 세션 보조</span></div>
+                  <div class="meter" role="img" aria-label="일렉트릭 기타 숙련도 80퍼센트"><span style="--v:80%"></span></div>
+                  <p>2집부터 리듬 기타 연주를 본인이 맡았다. 라이브에서는 서브 기타와 피드백 노이즈를 퍼포먼스의 일부로 쓴다.</p>
+                </li>
+                <li class="skill">
+                  <div class="skill__head"><span>비주얼 디렉팅 <em>VISUAL</em></span><span class="skill__val">앨범 아트 콘셉트 · 포스터</span></div>
+                  <div class="meter" role="img" aria-label="비주얼 디렉팅 숙련도 72퍼센트"><span style="--v:72%"></span></div>
+                  <p>앨범 아트워크의 콘셉트 기획과 라이브 포스터 디자인에 참여한다. 콘크리트, 정전기 노이즈, 인쇄 사고를 주요 모티프로 쓴다.</p>
+                </li>
+              </ul>
             </div>
           </div>
+
         </div>
       </div>
-
-      <!-- 캐릭터 그리드 -->
-      <div id="characters-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- JS로 동적 렌더링 -->
-      </div>
-    </section>
-
-    <!-- 4. 죠죠 전 파트 한눈에 보는 연대기 & 가계도 요약 카드 -->
-    <section class="comic-box p-6 sm:p-8 bg-slate-900 border border-slate-800">
-      <div class="mb-6">
-        <h3 class="text-xl sm:text-2xl font-black text-white flex items-center gap-2 mb-1">
-          <i class="fa-solid fa-timeline text-purple-400"></i> 1부~7부 죠스타 가문 연대기 & 세계관 구조
-        </h3>
-        <p class="text-xs sm:text-sm text-gray-400">100년의 피의 혈통과 우주의 일순으로 완성된 장대한 서사 구조</p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
-        <div class="p-4 rounded-xl bg-slate-950/70 border border-blue-500/30">
-          <div class="font-black text-blue-400 text-sm mb-1">Part 1 & 2 • 파문의 시대</div>
-          <p class="text-gray-300 leading-relaxed">
-            조나단 죠스타와 손자 죠셉 죠스타. 석가면의 흡혈귀와 태고의 지배자 '기둥 속 사내들'에 맞선 인간의 숭고한 용기와 파문(Hamon)의 호흡.
-          </p>
-        </div>
-        <div class="p-4 rounded-xl bg-slate-950/70 border border-purple-500/30">
-          <div class="font-black text-purple-400 text-sm mb-1">Part 3 & 4 • 스탠드의 만개</div>
-          <p class="text-gray-300 leading-relaxed">
-            쿠죠 죠타로의 이집트 원정과 히가시카타 죠스케의 모리오초 일상. '스탠드' 개념의 도입과 타로 카드/음악 오마주 능력의 집대성.
-          </p>
-        </div>
-        <div class="p-4 rounded-xl bg-slate-950/70 border border-amber-500/30">
-          <div class="font-black text-amber-400 text-sm mb-1">Part 5 & 6 • 숙명의 종막</div>
-          <p class="text-gray-300 leading-relaxed">
-            죠르노 죠바나의 황금의 바람과 쿠죠 죠린의 스톤 오션. 스탠드 레퀴엠과 우주 가속(일순)으로 100년에 걸친 DIO의 저주가 완결됨.
-          </p>
-        </div>
-        <div class="p-4 rounded-xl bg-slate-950/70 border border-sky-500/30">
-          <div class="font-black text-sky-400 text-sm mb-1">Part 7 • 신세계와 회전</div>
-          <p class="text-gray-300 leading-relaxed">
-            일순 후 평행세계인 1890년대 북미 대륙. 죠니 죠스타와 자이로 체펠리가 펼치는 대륙 횡단 레이스와 성인의 유해, 황금장방형의 회전(Spin).
-          </p>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- 캐릭터 상세 모달 -->
-  <div id="character-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 modal-backdrop hidden overflow-y-auto">
-    <div id="modal-content" class="bg-slate-950 border border-slate-700 rounded-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto shadow-2xl relative">
-      <!-- JS로 동적 렌더링 -->
     </div>
-  </div>
+  </section>
 
-  <!-- 스탠드 진단 테스트 모달 -->
-  <div id="quiz-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 modal-backdrop hidden">
-    <div class="bg-slate-950 border border-amber-500/40 rounded-2xl w-full max-w-xl p-6 sm:p-8 shadow-2xl relative modal-content-anim">
-      <div class="flex items-center justify-between pb-3 border-b border-slate-800 mb-6">
-        <div class="flex items-center gap-2">
-          <i class="fa-solid fa-wand-magic-sparkles text-amber-400 text-lg"></i>
-          <h3 class="text-xl font-black text-white">기묘한 스탠드 적성 테스트</h3>
-        </div>
-        <button id="close-quiz-btn" class="text-gray-400 hover:text-white text-lg">
-          <i class="fa-solid fa-xmark"></i>
+  <!-- ======================= 03 STORY / ROUTINE ======================= -->
+  <section class="section section--story" id="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-head__index">03 <span>/</span> STORY</p>
+        <h2 class="section-head__title" id="story-title">하루의 두 얼굴</h2>
+        <p class="section-head__note">낮의 문래동은 연습실이고, 밤의 홍대는 무대다.</p>
+      </div>
+
+      <div class="story-grid">
+
+        <article class="story-card reveal">
+          <div class="story-card__media">
+            <img src="assets/images/img_03_day.jpg" alt="문래동 연습실에서 기타를 무릎에 두고 가사 노트를 곁에 둔 채 앉아 있는 강도윤" width="1600" height="1200" loading="lazy">
+            <span class="story-card__tag">DAY</span>
+          </div>
+          <div class="story-card__body">
+            <p class="story-card__time">14:00 — MULLAE-DONG, REHEARSAL ROOM</p>
+            <h3>아이디어가 먼저, 소리는 나중</h3>
+            <p>
+              낡은 콘크리트 벽, 창으로 들어오는 오후 빛. 기타를 무릎에 올리고 스탠드에 걸린 노트에
+              문장을 먼저 적는다. “이 문장이 3분 안에 버틸 수 있나?”를 스스로에게 묻고, 버티지 못하면
+              과감히 지운다. 리허설은 대개 세 시간. 그중 한 시간은 아무 소리도 내지 않는다.
+            </p>
+            <ul class="story-card__meta">
+              <li>기타 · 노트 · 녹음기</li>
+              <li>작업 방식 — 1테이크 우선</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="story-card reveal" data-delay="1">
+          <div class="story-card__media">
+            <img src="assets/images/img_04_night.jpg" alt="붉은 조명 아래 홍대 클럽에서 기타를 치며 마이크에 소리치는 강도윤" width="1600" height="1200" loading="lazy">
+            <span class="story-card__tag story-card__tag--hot">NIGHT</span>
+          </div>
+          <div class="story-card__body">
+            <p class="story-card__time">22:30 — HONGDAE, LIVE CLUB</p>
+            <h3>45분, 한 번뿐인 테이크</h3>
+            <p>
+              사운드 체크가 끝나면 스탠드를 무대 앞으로 당긴다. 첫 곡의 피드백 노이즈가 시작 신호다.
+              정해진 멘트는 거의 하지 않는다. 대신 관객의 첫 줄까지 내려가 노래하고, 다시 무대로
+              올라와 마지막 곡을 두 배 빠르게 끝낸다. 앙코르는 밴드가 아니라 관객이 정한다.
+            </p>
+            <ul class="story-card__meta">
+              <li>세트 9곡 · 약 45분</li>
+              <li>무대 — 홍대, 합정, 문래 클럽</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <ol class="routine reveal" aria-label="공연일 루틴">
+        <li><span class="routine__t">14:00</span><span class="routine__l">리허설 · 가사 수정</span></li>
+        <li><span class="routine__t">18:30</span><span class="routine__l">장비 이동 · 세팅</span></li>
+        <li><span class="routine__t">20:00</span><span class="routine__l">사운드 체크</span></li>
+        <li><span class="routine__t">22:30</span><span class="routine__l">무대 · 45분</span></li>
+        <li><span class="routine__t">00:40</span><span class="routine__l">정리 · 다음 문장</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ======================= 04 DISCOGRAPHY ======================= -->
+  <section class="section section--works" id="works" aria-labelledby="works-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-head__index">04 <span>/</span> DISCOGRAPHY &amp; WORKS</p>
+        <h2 class="section-head__title" id="works-title">음반과 무대</h2>
+        <p class="section-head__note">카드를 누르면 수록곡과 작업 노트가 열립니다.</p>
+      </div>
+
+      <div class="works-grid">
+
+        <button class="work reveal" type="button" data-modal="modal-work1" aria-haspopup="dialog">
+          <span class="work__media">
+            <img src="assets/images/img_05_album1.jpg" alt="정전기 노이즈가 겹쳐진 서울 야경 앨범 커버" width="1200" height="1200" loading="lazy">
+            <span class="work__badge">EP 01</span>
+          </span>
+          <span class="work__body">
+            <span class="work__meta">2025.08 · EP · 5 TRACKS</span>
+            <span class="work__title">UNDERGROUND STATIC</span>
+            <span class="work__track">타이틀곡 〈No Signal in Seoul〉</span>
+            <span class="work__more">자세히 보기 <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
+          </span>
         </button>
-      </div>
 
-      <div id="quiz-body">
-        <!-- JS로 동적 렌더링 -->
+        <button class="work reveal" data-delay="1" type="button" data-modal="modal-work2" aria-haspopup="dialog">
+          <span class="work__media">
+            <img src="assets/images/img_06_album2.jpg" alt="모노톤 콘크리트 계단실에 주황빛이 스며드는 앨범 커버" width="1200" height="1200" loading="lazy">
+            <span class="work__badge">EP 02</span>
+          </span>
+          <span class="work__body">
+            <span class="work__meta">2026.06 · EP · 6 TRACKS</span>
+            <span class="work__title">CONCRETE YOUTH</span>
+            <span class="work__track">타이틀곡 〈Burnout Club〉</span>
+            <span class="work__more">자세히 보기 <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
+          </span>
+        </button>
+
+        <button class="work reveal" data-delay="2" type="button" data-modal="modal-work3" aria-haspopup="dialog">
+          <span class="work__media">
+            <img src="assets/images/img_07_live.jpg" alt="스모그 속 앰프와 마이크 스탠드를 주황과 검정으로 인쇄한 공연 포스터" width="1200" height="1200" loading="lazy">
+            <span class="work__badge work__badge--live">LIVE</span>
+          </span>
+          <span class="work__body">
+            <span class="work__meta">2025.09 — 2026.07 · 단독 공연 · 투어</span>
+            <span class="work__title">STATIC NIGHT</span>
+            <span class="work__track">첫 단독 기획 공연 · 서울/부산 클럽 투어</span>
+            <span class="work__more">자세히 보기 <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
+          </span>
+        </button>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 05 HIGHLIGHT & CONTACT ======================= -->
+  <section class="section section--highlight" id="highlight" aria-labelledby="highlight-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-head__index">05 <span>/</span> HIGHLIGHT</p>
+        <h2 class="section-head__title" id="highlight-title">무대 위의 45분</h2>
+        <p class="section-head__note">2025—2026 라이브 기록, 그리고 섭외 채널.</p>
+      </div>
+    </div>
+
+    <figure class="highlight reveal">
+      <img src="assets/images/img_08_highlight.jpg" alt="홍대 클럽 무대에서 관객을 향해 마이크 스탠드를 잡고 서 있는 강도윤" width="1920" height="1080" loading="lazy">
+      <figcaption class="highlight__caption">
+        <span class="highlight__tag">LIVE FOOTAGE</span>
+        <strong>〈STATIC NIGHT〉 앙코르 — 2025.09, 서울</strong>
+        <span>관객 220명 · 세트 9곡 · 전석 매진</span>
+      </figcaption>
+    </figure>
+
+    <div class="container">
+      <div class="highlight-grid">
+
+        <div class="career reveal">
+          <h3 class="mini-head"><span>LIVE &amp; CAREER</span> 주요 활동 이력</h3>
+          <ol class="timeline">
+            <li>
+              <span class="timeline__date">2024 하반기</span>
+              <div class="timeline__text"><strong>서울 홍대 클럽 라이브 시작</strong><p>FF, 프리즘홀, 스트레인지프룻 등 홍대 인근 클럽을 중심으로 활동을 시작.</p></div>
+            </li>
+            <li>
+              <span class="timeline__date">2025.09</span>
+              <div class="timeline__text"><strong>1집 발매 기념 단독 공연 〈STATIC NIGHT〉</strong><p>첫 단독 기획 공연, 전석 매진.</p></div>
+            </li>
+            <li>
+              <span class="timeline__date">2026.07</span>
+              <div class="timeline__text"><strong>2집 발매 기념 클럽 투어</strong><p>서울 · 부산 2개 도시 클럽 투어 진행.</p></div>
+            </li>
+            <li>
+              <span class="timeline__date">2026 하반기</span>
+              <div class="timeline__text"><strong>컴필레이션 참여 · 페스티벌 서브 스테이지</strong><p>인디 록 컴필레이션 앨범 참여 및 로컬 록 페스티벌 서브 스테이지 출연.</p></div>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="contact reveal" data-delay="1" id="contact" aria-labelledby="contact-title">
+          <h3 class="mini-head"><span>BOOKING &amp; CONTACT</span> 섭외 및 채널</h3>
+          <p class="contact__lead">공연·페스티벌 섭외, 인터뷰, 음원 사용 문의를 받습니다. 공연 일정은 최소 4주 전에 조율합니다.</p>
+
+          <ul class="contact__list">
+            <li>
+              <span class="contact__label">공연 섭외 / BOOKING</span>
+              <button class="copy" type="button" data-copy="booking@rustynoise.kr">booking@rustynoise.kr<span class="copy__hint">복사</span></button>
+            </li>
+            <li>
+              <span class="contact__label">인터뷰 · 촬영 / PRESS</span>
+              <button class="copy" type="button" data-copy="press@rustynoise.kr">press@rustynoise.kr<span class="copy__hint">복사</span></button>
+            </li>
+            <li>
+              <span class="contact__label">SNS</span>
+              <div class="contact__sns">
+                <button class="copy" type="button" data-copy="@rusty.noise">Instagram @rusty.noise</button>
+                <button class="copy" type="button" data-copy="@rustynoise_official">X @rustynoise_official</button>
+                <button class="copy" type="button" data-copy="RUSTY NOISE">YouTube · RUSTY NOISE</button>
+              </div>
+            </li>
+          </ul>
+
+          <div class="contact__now">
+            <span class="contact__now-dot" aria-hidden="true"></span>
+            <p><strong>2026.12</strong> — 연말 클럽 라이브 준비 중. 확정 일정은 채널에 공지.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="brand__mark" aria-hidden="true">RN</span>
+      <p><strong>강도윤 / DOYOON</strong><br>RUSTY NOISE — 메인 보컬 · 프론트맨</p>
+    </div>
+    <p class="site-footer__note">
+      본 페이지는 수업 과제(개인 PR 포트폴리오)로 제작된 <strong>가상 아티스트</strong>의 소개 사이트입니다.
+      등장하는 인물·밴드·음반 정보는 창작된 설정입니다.
+    </p>
+    <p class="site-footer__meta">© <span id="year">2026</span> RUSTY NOISE · SEOUL, KR<br>DESIGNED AS A ONE-PAGE ARCHIVE</p>
+  </div>
+</footer>
+
+<!-- ======================= MODALS ======================= -->
+
+<!-- Character identity sheet -->
+<div class="modal" id="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel modal__panel--wide" role="document">
+    <button class="modal__close" type="button" data-close aria-label="닫기">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+    </button>
+    <p class="modal__kicker">CHARACTER IDENTITY SHEET — 3 ANGLES</p>
+    <h2 class="modal__title" id="sheet-title">강도윤 캐릭터 설정</h2>
+
+    <div class="sheet-grid">
+      <figure class="modal__figure">
+        <img src="assets/images/img_00_sheet.jpg" alt="강도윤 캐릭터의 정면, 3/4 측면, 측면 세 각도 설정화" width="1248" height="832">
+        <figcaption>FRONT / THREE-QUARTER / PROFILE — 2026</figcaption>
+      </figure>
+
+      <dl class="sheet-specs">
+      <div><dt>나이</dt><dd>만 22세 (2004년생)</dd></div>
+      <div><dt>헤어</dt><dd>짧고 살짝 흐트러진 흑발, 가르마의 잔머리</dd></div>
+      <div><dt>귀걸이</dt><dd class="is-accent">왼쪽 귀에만 작은 실버 링 1개 — 오른쪽 귀에는 착용하지 않음</dd></div>
+      <div><dt>의상</dt><dd>워싱 처리된 차콜/블랙 데님 재킷 + 빈티지 밴드 그래픽 티셔츠</dd></div>
+      <div><dt>액세서리</dt><dd>얇은 실버 체인 목걸이</dd></div>
+        <div><dt>무드</dt><dd>무심한 표정, 낮은 시선, 무대 위에서만 터지는 에너지</dd></div>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<!-- Work 1 -->
+<div class="modal" id="modal-work1" role="dialog" aria-modal="true" aria-labelledby="work1-title" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="document">
+    <button class="modal__close" type="button" data-close aria-label="닫기">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+    </button>
+    <div class="modal__grid">
+      <figure class="modal__cover">
+        <img src="assets/images/img_05_album1.jpg" alt="UNDERGROUND STATIC 앨범 커버" width="1200" height="1200">
+      </figure>
+      <div class="modal__content">
+        <p class="modal__kicker">EP 01 · 2025.08 · 5 TRACKS</p>
+        <h2 class="modal__title" id="work1-title">UNDERGROUND STATIC</h2>
+        <p class="modal__sub">타이틀곡 〈No Signal in Seoul〉</p>
+        <p>서울의 밤거리와 청춘의 방황을 거친 기타 리프와 직설적인 보컬로 담아낸 데뷔 EP. 클럽 라이브에서 먼저 다듬은 다섯 곡을 짧은 세션으로 녹음했다.</p>
+
+        <h3 class="modal__h3">TRACKLIST</h3>
+        <ol class="tracklist">
+          <li><span>01</span><em>Static Intro</em><i>1:12</i></li>
+          <li><span>02</span><em>No Signal in Seoul</em><i>3:04</i></li>
+          <li><span>03</span><em>Antenna Down</em><i>2:48</i></li>
+          <li><span>04</span><em>새벽 세 시의 골목</em><i>3:31</i></li>
+          <li><span>05</span><em>Last Train from Hongdae</em><i>4:02</i></li>
+        </ol>
+
+        <h3 class="modal__h3">CREATIVE ROLE</h3>
+        <ul class="role-list">
+          <li>전곡 작사 · 메인 멜로디 작곡</li>
+          <li>리듬 기타 세션 (트랙 2, 4)</li>
+          <li>앨범 아트 콘셉트 기획 — 정전기 노이즈, 서울 야경</li>
+        </ul>
+
+        <h3 class="modal__h3">NOTES</h3>
+        <p class="modal__note">“완성된 곡보다 무대에서 살아남은 곡을 남기고 싶었다. 그래서 대부분을 한 번에 녹음했고, 틀린 부분은 지우지 않았다.”</p>
       </div>
     </div>
   </div>
+</div>
 
-  <!-- 푸터 -->
-  <footer class="mt-auto bg-slate-950 border-t border-slate-800 py-8 px-4 text-center text-xs text-gray-500">
-    <div class="max-w-7xl mx-auto space-y-2">
-      <p class="font-bold text-gray-400">
-        죠죠의 기묘한 모험 (JoJo's Bizarre Adventure / ジョジョの奇妙な冒険)
-      </p>
-      <p>
-        원작: 아라키 히로히코 (荒木飛呂彦) | 슈에이샤 (Shueisha) | 애니메이션 제작: david production
-      </p>
-      <p class="text-gray-600">
-        본 웹사이트는 죠죠의 기묘한 모험 1부~7부의 등장인물과 줄거리를 감상 및 학습할 수 있도록 제작된 팬 아카이브 웹 애플리케이션입니다.
-      </p>
+<!-- Work 2 -->
+<div class="modal" id="modal-work2" role="dialog" aria-modal="true" aria-labelledby="work2-title" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="document">
+    <button class="modal__close" type="button" data-close aria-label="닫기">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+    </button>
+    <div class="modal__grid">
+      <figure class="modal__cover">
+        <img src="assets/images/img_06_album2.jpg" alt="CONCRETE YOUTH 앨범 커버" width="1200" height="1200">
+      </figure>
+      <div class="modal__content">
+        <p class="modal__kicker">EP 02 · 2026.06 · 6 TRACKS</p>
+        <h2 class="modal__title" id="work2-title">CONCRETE YOUTH</h2>
+        <p class="modal__sub">타이틀곡 〈Burnout Club〉</p>
+        <p>한층 단단해진 밴드 사운드와 서사적인 가사가 돋보이는 두 번째 EP. 도윤이 직접 기타 연주와 프로듀싱에 참여한 여섯 곡이 수록되었다.</p>
+
+        <h3 class="modal__h3">TRACKLIST</h3>
+        <ol class="tracklist">
+          <li><span>01</span><em>Concrete Youth</em><i>3:22</i></li>
+          <li><span>02</span><em>Burnout Club</em><i>3:11</i></li>
+          <li><span>03</span><em>회색 오후의 소음</em><i>3:45</i></li>
+          <li><span>04</span><em>Rust &amp; Honey</em><i>2:59</i></li>
+          <li><span>05</span><em>콘크리트 계단</em><i>4:18</i></li>
+          <li><span>06</span><em>Still Not Tired</em><i>3:07</i></li>
+        </ol>
+
+        <h3 class="modal__h3">CREATIVE ROLE</h3>
+        <ul class="role-list">
+          <li>전곡 작사 · 작곡</li>
+          <li>리듬 / 리드 기타 연주 (전곡)</li>
+          <li>프로듀싱 공동 참여 — 편곡 방향과 톤 메이킹</li>
+        </ul>
+
+        <h3 class="modal__h3">NOTES</h3>
+        <p class="modal__note">1집이 “지하에서 올라온 소리”였다면, 2집은 “지상의 콘크리트에 부딪힌 소리”. 타이틀곡 〈Burnout Club〉은 다 같이 지쳐 있지만 아직 나가지는 않은 사람들을 위한 노래다.</p>
+      </div>
     </div>
-  </footer>
+  </div>
+</div>
 
-  <!-- 스크립트 로드 -->
-  <script src="js/data.js"></script>
-  <script src="js/app.js"></script>
+<!-- Work 3 -->
+<div class="modal" id="modal-work3" role="dialog" aria-modal="true" aria-labelledby="work3-title" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="document">
+    <button class="modal__close" type="button" data-close aria-label="닫기">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+    </button>
+    <div class="modal__grid">
+      <figure class="modal__cover">
+        <img src="assets/images/img_07_live.jpg" alt="STATIC NIGHT 공연 포스터 비주얼" width="1200" height="1200">
+      </figure>
+      <div class="modal__content">
+        <p class="modal__kicker">LIVE · 2025.09 — 2026.07</p>
+        <h2 class="modal__title" id="work3-title">STATIC NIGHT</h2>
+        <p class="modal__sub">첫 단독 기획 공연 · 서울/부산 클럽 투어</p>
+        <p>1집 EP 발매를 기념한 첫 단독 기획 공연. 무대 연출과 포스터까지 직접 관여한 첫 쇼로, 오픈과 동시에 전석 매진되었다. 이후 2집 발매 기념 클럽 투어로 확장되었다.</p>
+
+        <h3 class="modal__h3">SETLIST — 2025.09 SEOUL</h3>
+        <ol class="tracklist tracklist--set">
+          <li><span>01</span><em>Static Intro</em><i>OPEN</i></li>
+          <li><span>02</span><em>No Signal in Seoul</em><i></i></li>
+          <li><span>03</span><em>Antenna Down</em><i></i></li>
+          <li><span>04</span><em>새벽 세 시의 골목</em><i></i></li>
+          <li><span>05</span><em>Last Train from Hongdae</em><i></i></li>
+          <li><span>06</span><em>Burnout Club</em><i>신곡</i></li>
+          <li><span>07</span><em>Concrete Youth</em><i>신곡</i></li>
+          <li><span>08</span><em>Rust &amp; Honey</em><i></i></li>
+          <li><span>09</span><em>Still Not Tired</em><i>ENCORE</i></li>
+        </ol>
+
+        <h3 class="modal__h3">CREATIVE ROLE</h3>
+        <ul class="role-list">
+          <li>공연 기획 · 연출 공동 참여</li>
+          <li>세트리스트 구성 및 무대 동선 설계</li>
+          <li>포스터 · 무대 비주얼 디렉팅</li>
+        </ul>
+
+        <h3 class="modal__h3">NOTES</h3>
+        <p class="modal__note">2026.07 서울 · 부산 2개 도시 클럽 투어로 이어졌다. 앙코르는 정해두지 않았고, 관객이 부르면 다시 무대에 올랐다.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
 </body>
 </html>
